@@ -1,0 +1,10 @@
+{
+    "model_name": "Tuned Random Forest Classifier",
+    "accuracy": 0.8815,
+    "f1_score": 0.886873508353222,
+    "roc_auc": 0.9076499988474541,
+    "base_rf_accuracy": 0.8795,
+    "base_rf_f1": 0.8850739151168335,
+    "logistic_regression_accuracy": 0.833,
+    "logistic_regression_f1": 0.845227062094532
+}
